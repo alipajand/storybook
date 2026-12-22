@@ -272,6 +272,7 @@ export const storybookTest = async (options?: UserOptions): Promise<Plugin[]> =>
 
   const pluginsToIgnore = [
     'storybook:react-docgen-plugin',
+    'storybook:react-docgen-hmr-plugin',
     'vite:react-docgen-typescript', // aka @joshwooding/vite-plugin-react-docgen-typescript
     'storybook:svelte-docgen-plugin',
     'storybook:vue-component-meta-plugin',

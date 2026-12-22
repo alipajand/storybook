@@ -5,6 +5,7 @@ import {
   prepareReactBuilderDocgen,
 } from '@storybook/react/internal/builder-docgen';
 
+import { reactDocgenHmr } from './plugins/react-docgen-hmr.ts';
 import type { StorybookConfig } from './types.ts';
 
 export const core: PresetProperty<'core'> = {
@@ -70,6 +71,8 @@ export const viteFinal: NonNullable<StorybookConfig['viteFinal']> = async (confi
       })
     );
   }
+
+  plugins.push(reactDocgenHmr());
 
   return { ...config, plugins };
 };
